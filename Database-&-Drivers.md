@@ -16,6 +16,10 @@ Handles setting up connection(s) for your MongoDB. The following methods/propert
 | `.name` | Property | - | The name of the driver |
 | `.connect()` | Method | - | Will attempt to establish a connection to the mongo database |
 
+Models can be found in the models directory, relative to the MongoDB driver.
+
+Models can be access anywhere in the application from `import modelName from 'mongo-models/modelname'`;
+
 ## Driver: MySQL
 
 Handles setting up connection(s) for your MySQL/MariaDB. The following methods/propertes are available on the component:
