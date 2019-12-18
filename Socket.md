@@ -4,5 +4,5 @@ The following methods are available on the socket component:
 
 | Method | Parameters | Output |
 | --- | --- | --- |
-| `.toEveryone(..)` | <string> eventName, <mixed> payload | Send an event to all connected clients. |
-| `.toChannel(..)` | <string> channelName, <string> eventName, <mixed> payload | Send an event to a specific channel/room. |
+| `.toEveryone(..)` | \<string\> eventName, \<mixed\> payload | Send an event to all connected clients. |
+| `.toChannel(..)` | \<string\> channelName, \<string\> eventName, \<mixed\> payload | Send an event to a specific channel/room. |
